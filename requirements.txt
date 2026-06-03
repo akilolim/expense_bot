@@ -1,0 +1,19 @@
+# Telegram
+pyTelegramBotAPI>=4.21.0
+
+# Web (async HTTP, нужен pyTelegramBotAPI)
+aiohttp>=3.9.0
+
+# База данных
+SQLAlchemy>=2.0.0
+aiosqlite>=0.19.0
+
+# Графики
+matplotlib>=3.8.0
+
+# Окружение
+python-dotenv>=1.0.0
+
+# Тестирование
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

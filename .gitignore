@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Тесты
+.pytest_cache/
+
+# Окружение
+.env
+*.env
+
+# База данных (генерируется автоматически при запуске)
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
